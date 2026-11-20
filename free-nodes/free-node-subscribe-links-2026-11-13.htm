@@ -273,22 +273,38 @@ A：短期使用无明显影响，但建议关闭不使用的后台代理，避�
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/2026-11-12-free-ssr-subscribe.htm">11月12日→21.4M/S|2026年最新免费节点SSR节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点/Trojan节点订阅链接地址</a></p>
+        <p>下一个：<a href="/free-nodes/2026-11-14-free-ssr-subscribe.htm">11月14日→19.6M/S|2026年最新免费节点V2ray节点/Trojan节点/Singbox节点/SSR节点/Shadowrocket节点/Clash节点订阅链接地址</a></p>
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>如何使用 Docker 部署 sing-box 或 v2ray？</h5></div>
+    <div class="panel-heading"><h5>Netch 的透明代理适合哪些应用场景？</h5></div>
     <div class="panel-body">
-        选择官方或社区维护的 Docker 镜像，编写 docker-compose.yml 指定配置文件挂载、网络模式与端口映射。使用容器管理可以隔离运行环境、便于日志采集并与反向代理（如 Nginx）协同工作。<hr />    </div>
+        透明代理通过 TUN 或 WinDivert 拦截系统 IP 层流量，无需配置每个应用。适合全局科学上网、在线游戏或对局域网设备统一代理的场景。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 支持节点批量更新吗？</h5></div>
+    <div class="panel-heading"><h5>VMess 节点的 alterId 参数还需要设置吗？</h5></div>
     <div class="panel-body">
-        支持。Nekoray 可通过订阅 URL 批量下载最新节点并替换旧节点。结合定时更新功能，可保持节点列表最新，减少手动维护和配置工作。<hr />    </div>
+        在新版 V2Ray/Xray 内核中，alterId 已被废弃，不再影响认证逻辑。建议用户设置为 0 或删除该字段，以避免连接异常或不兼容情况。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>V2RayN 的作用是什么？</h5></div>
     <div class="panel-body">
         V2RayN 是 V2Ray 的 Windows 图形客户端，提供节点管理、订阅导入、日志查看等功能。它支持多协议配置，并可与系统代理集成，是 Windows 用户最常用的代理管理工具之一。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Hysteria2 多路复用如何优化短连接性能？</h5></div>
+    <div class="panel-body">
+        多路复用允许多个短连接共享同一通道，减少握手延迟和资源消耗。适用于游戏、即时通讯等高频短连接场景，提高吞吐量和连接稳定性，优化整体网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray 的流量分流规则支持哪些条件？</h5></div>
+    <div class="panel-body">
+        V2Ray 支持按域名、IP、端口、协议或用户标签进行分流。用户可灵活设置国内直连、国外代理或特定节点，实现精准控制和网络优化。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Mellow 的全局代理如何启用？</h5></div>
+    <div class="panel-body">
+        在 Mellow 中可通过开启 TUN 模式来启用全局代理。启用后，系统的所有流量都会经过代理转发，可实现全面科学上网。需注意系统防火墙可能会提示权限请求。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>V2Ray 如何实现分流规则？</h5></div>
@@ -301,29 +317,14 @@ A：短期使用无明显影响，但建议关闭不使用的后台代理，避�
         通过分流规则，将流媒体域名匹配到高速节点，而其他流量走备用节点。保证视频播放流畅，同时节约带宽资源，提升整体网络速度和体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Netch 的透明代理适合哪些应用场景？</h5></div>
+    <div class="panel-heading"><h5>Nekoray 支持节点批量更新吗？</h5></div>
     <div class="panel-body">
-        透明代理通过 TUN 或 WinDivert 拦截系统 IP 层流量，无需配置每个应用。适合全局科学上网、在线游戏或对局域网设备统一代理的场景。<hr />    </div>
+        支持。Nekoray 可通过订阅 URL 批量下载最新节点并替换旧节点。结合定时更新功能，可保持节点列表最新，减少手动维护和配置工作。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess 节点的 alterId 参数还需要设置吗？</h5></div>
+    <div class="panel-heading"><h5>如何使用 Docker 部署 sing-box 或 v2ray？</h5></div>
     <div class="panel-body">
-        在新版 V2Ray/Xray 内核中，alterId 已被废弃，不再影响认证逻辑。建议用户设置为 0 或删除该字段，以避免连接异常或不兼容情况。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Hysteria2 多路复用如何优化短连接性能？</h5></div>
-    <div class="panel-body">
-        多路复用允许多个短连接共享同一通道，减少握手延迟和资源消耗。适用于游戏、即时通讯等高频短连接场景，提高吞吐量和连接稳定性，优化整体网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Mellow 的全局代理如何启用？</h5></div>
-    <div class="panel-body">
-        在 Mellow 中可通过开启 TUN 模式来启用全局代理。启用后，系统的所有流量都会经过代理转发，可实现全面科学上网。需注意系统防火墙可能会提示权限请求。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的流量分流规则支持哪些条件？</h5></div>
-    <div class="panel-body">
-        V2Ray 支持按域名、IP、端口、协议或用户标签进行分流。用户可灵活设置国内直连、国外代理或特定节点，实现精准控制和网络优化。    </div>
+        选择官方或社区维护的 Docker 镜像，编写 docker-compose.yml 指定配置文件挂载、网络模式与端口映射。使用容器管理可以隔离运行环境、便于日志采集并与反向代理（如 Nginx）协同工作。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -371,16 +372,16 @@ A：短期使用无明显影响，但建议关闭不使用的后台代理，避�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-free-ssr-subscribe.htm" title="11月12日→21.4M/S|2026年最新免费节点SSR节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点/Trojan节点订阅链接地址">11月12日→21.4M/S|2026年最新免费节点SSR节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点/Trojan节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-10-11.htm" title="10月11日→22.6M/S|2025年最新免费节点Shadowrocket节点/V2ray节点/SSR节点/Trojan节点/Clash节点/Singbox节点订阅链接地址">10月11日→22.6M/S|2025年最新免费节点Shadowrocket节点/V2ray节点/SSR节点/Trojan节点/Clash节点/Singbox节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-8-clash-v2ray-ss-ssr.htm" title="11月8日→22.8M/S|2026年最新免费节点Trojan节点/V2ray节点/Shadowrocket节点/Singbox节点/SSR节点/Clash节点订阅链接地址">11月8日→22.8M/S|2026年最新免费节点Trojan节点/V2ray节点/Shadowrocket节点/Singbox节点/SSR节点/Clash节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-11-5.htm" title="11月5日→21.2M/S|2025年最新免费节点Clash节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点/Trojan节点订阅链接地址">11月5日→21.2M/S|2025年最新免费节点Clash节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点/Trojan节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-7.htm" title="11月7日→19.7M/S|2025年最新免费节点Trojan节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点订阅链接地址">11月7日→19.7M/S|2025年最新免费节点Trojan节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-10-28-free-node-subscribe.htm" title="10月28日→22.7M/S|2025年最新免费节点Trojan节点/V2ray节点/Clash节点/SSR节点/Shadowrocket节点/Singbox节点订阅链接地址">10月28日→22.7M/S|2025年最新免费节点Trojan节点/V2ray节点/Clash节点/SSR节点/Shadowrocket节点/Singbox节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-v2ray-subscribe-2026-11-1.htm" title="11月1日→20.6M/S|2025年最新免费节点Trojan节点/V2ray节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点订阅链接地址">11月1日→20.6M/S|2025年最新免费节点Trojan节点/V2ray节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-29.htm" title="10月29日→18.7M/S|2025年最新免费节点V2ray节点/Shadowrocket节点/SSR节点/Clash节点/Trojan节点/Singbox节点订阅链接地址">10月29日→18.7M/S|2025年最新免费节点V2ray节点/Shadowrocket节点/SSR节点/Clash节点/Trojan节点/Singbox节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-2-node-share.htm" title="11月2日→22.2M/S|2025年最新免费节点V2ray节点/Trojan节点/Shadowrocket节点/Clash节点/SSR节点/Singbox节点订阅链接地址">11月2日→22.2M/S|2025年最新免费节点V2ray节点/Trojan节点/Shadowrocket节点/Clash节点/SSR节点/Singbox节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-15.htm" title="11月15日→18M/S|2026年最新免费节点V2ray节点/Trojan节点/Shadowrocket节点/SSR节点/Clash节点/Singbox节点订阅链接地址">11月15日→18M/S|2026年最新免费节点V2ray节点/Trojan节点/Shadowrocket节点/SSR节点/Clash节点/Singbox节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-10-31.htm" title="10月31日→21.8M/S|2025年最新免费节点SSR节点/Trojan节点/Shadowrocket节点/Clash节点/Singbox节点/V2ray节点订阅链接地址">10月31日→21.8M/S|2025年最新免费节点SSR节点/Trojan节点/Shadowrocket节点/Clash节点/Singbox节点/V2ray节点订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-v2ray-subscribe-2026-10-19.htm" title="10月19日→22.5M/S|2025年最新免费节点V2ray节点/Singbox节点/SSR节点/Shadowrocket节点/Clash节点/Trojan节点订阅链接地址">10月19日→22.5M/S|2025年最新免费节点V2ray节点/Singbox节点/SSR节点/Shadowrocket节点/Clash节点/Trojan节点订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-11.htm" title="11月11日→19.4M/S|2026年最新免费节点Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点订阅链接地址">11月11日→19.4M/S|2026年最新免费节点Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-10-17.htm" title="10月17日→21.2M/S|2025年最新免费节点Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/Trojan节点/SSR节点订阅链接地址">10月17日→21.2M/S|2025年最新免费节点Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/Trojan节点/SSR节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-14-free-ssr-subscribe.htm" title="10月14日→19.5M/S|2025年最新免费节点Trojan节点/V2ray节点/SSR节点/Shadowrocket节点/Clash节点/Singbox节点订阅链接地址">10月14日→19.5M/S|2025年最新免费节点Trojan节点/V2ray节点/SSR节点/Shadowrocket节点/Clash节点/Singbox节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-v2ray-subscribe-2026-10-25.htm" title="10月25日→19.2M/S|2025年最新免费节点Clash节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点订阅链接地址">10月25日→19.2M/S|2025年最新免费节点Clash节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-10-free-ssr-subscribe.htm" title="11月10日→19.2M/S|2026年最新免费节点Trojan节点/V2ray节点/SSR节点/Shadowrocket节点/Clash节点/Singbox节点订阅链接地址">11月10日→19.2M/S|2026年最新免费节点Trojan节点/V2ray节点/SSR节点/Shadowrocket节点/Clash节点/Singbox节点订阅链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -392,7 +393,7 @@ A：短期使用无明显影响，但建议关闭不使用的后台代理，避�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">13</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">20</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
